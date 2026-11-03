@@ -50,6 +50,10 @@ November 22, 2024
 [View poster](posters/2024_Thesis_Poster_2024_11_22.pdf) · [Event page](https://community.amstat.org/wisconsinchapter/discussion/poster-session-friday-1122-5pm-at-uwmadison)
 
 ## Awards
+
+### *Outstanding First-Year Master's Student Award*
+University of Michigan, Biostatistics, 2025–2026
+
 ### *Trewartha Senior Honors Thesis Research Grant ($1,500)*
 University of Wisconsin-Madison, 2024-2025
 
