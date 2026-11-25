@@ -9,6 +9,7 @@ This repository contains my CV, research presentations, posters, and other acade
 - [Posters](#posters)
 - [Senior Honors Thesis](https://minds.wisc.edu/items/8b070351-3e49-4a6f-a9c3-0f1a2cfca391)
 - [Awards](#Awards)
+- [Google Scholar](https://scholar.google.com/citations?user=U01i-bYAAAAJ&hl=en)
 
 ## Research Presentations
 
