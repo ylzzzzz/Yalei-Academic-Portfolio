@@ -13,6 +13,13 @@ This repository contains my CV, research presentations, posters, and other acade
 
 ## Research Presentations
 
+### *Multiscale Model for Spatial Cell–Cell Interactions*
+ENAR Spring Meeting 
+March 17, 2027 (scheduled)
+
+[Event page](https://www.enar.org/2027-preliminary-program-agenda#wed)
+
+
 ### *A Distance-Dependent Model for Spatial Cell–Cell Interactions*
 Michigan Student Symposium for Interdisciplinary Statistical Sciences (MSSISS)  
 March 27, 2026  
