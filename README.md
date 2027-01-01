@@ -14,7 +14,7 @@ This repository contains my CV, research presentations, posters, and other acade
 ## Research Presentations
 
 ### *Multiscale Model for Spatial Cell–Cell Interactions*
-ENAR Spring Meeting  
+ENAR Spring Meeting, Oral contributed session
 March 17, 2027 (scheduled)
 
 [Event page](https://www.enar.org/2027-preliminary-program-agenda#wed)
